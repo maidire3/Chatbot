@@ -1,5 +1,7 @@
 # Tongue AI News Chatbot
 
+Provalo su RENDER al link: https://chatbot-sng9.onrender.com/ [https://chatbot-sng9.onrender.com/]
+
 Chatbot AI full-stack progettato per Tongue, pensato per aiutare l'utente a capire rapidamente cosa è successo nel mondo a partire da articoli di testate giornalistiche.
 
 L'utente seleziona una data, scrive in linguaggio naturale l'argomento che vuole approfondire e il sistema:
