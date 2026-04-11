@@ -28,10 +28,16 @@ async function readJsonResponse(response) {
   }
 }
 
+function getDefaultNewsDate() {
+  const date = new Date();
+  date.setDate(date.getDate() - 1);
+  return date.toISOString().slice(0, 10);
+}
+
 export default function App() {
   const [conversationId, setConversationId] = useState("");
   const [message, setMessage] = useState("");
-  const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
+  const [date, setDate] = useState(getDefaultNewsDate());
   const [response, setResponse] = useState(null);
   const [error, setError] = useState("");
   const [isLoading, setIsLoading] = useState(false);
